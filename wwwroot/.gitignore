@@ -1,18 +1,11 @@
-# Build folders
 bin/
 obj/
-
-# Visual Studio files
 .vs/
-*.user
-*.suo
-
-# Logs
 Logs/
 *.log
-
-# Database files
+*.user
+*.suo
 *.db
-
-# Environment files
+*.db-shm
+*.db-wal
 .env
